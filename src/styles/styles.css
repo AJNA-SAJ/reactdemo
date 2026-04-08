@@ -2,12 +2,12 @@
 body {
   font-family: Arial, Helvetica, sans-serif;
   margin: 0;
-  background-color: #f5f5f5;
+  background-color:#eef2f7;
 }
 
 /* Navigation bar styling */
 nav {
-  background-color: #e6e6e6;
+  background-color: #1f3a5f;
   padding: 12px;
   text-align: center;
 }
@@ -16,13 +16,13 @@ nav {
 nav a {
   margin: 0 15px;
   text-decoration: none;
-  color: black;
+  color: white;
   font-weight: bold;
 }
 
 /* Hover effect for navigation links */
 nav a:hover {
-  color: #0077cc;
+  color: #ffd166;
 }
 
 /* Page container */
@@ -33,7 +33,7 @@ nav a:hover {
 /* Card style used for dashboard blocks */
 .card {
   background-color: white;
-  border: 1px solid #cccccc;
+  border: 1px solid #dcdcdc;
   padding: 20px;
   margin-top: 20px;
   width: 250px;
@@ -43,7 +43,7 @@ nav a:hover {
 /* Button styling */
 button {
   padding: 10px 15px;
-  background-color: #0077cc;
+  background-color: #1f3a5f;
   color: white;
   border: none;
   border-radius: 4px;
@@ -52,14 +52,14 @@ button {
 
 /* Button hover effect */
 button:hover {
-  background-color: #005fa3;
+  background-color: #162c48;
 }
 
 /* Inventory list styling */
 ul {
   background-color: white;
   padding: 15px;
-  border: 1px solid #cccccc;
-  width: 250px;
+  border: 1px solid #dcdcdc;
+  width: 220px;
   list-style-type: square;
 }

@@ -7,7 +7,7 @@ function Navbar() {
   const navStyle = {
     padding: "10px",
     backgroundColor: "#ddd"
-  };
+  };//inline styling
 
   return (
 

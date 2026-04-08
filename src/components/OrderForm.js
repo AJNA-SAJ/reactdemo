@@ -2,6 +2,7 @@ import React,{ useState } from "react";
 
 function OrderForm(props) {
     const[product,setProduct]=useState("keyboard");
+    //stores selectedproduct and changes when dropdown changes
   return (
 
     <div className="card">
@@ -19,9 +20,7 @@ function OrderForm(props) {
       <button onClick={()=>props.placeOrder(product)}>
         Place Order
       </button>
-
     </div>
-
   );
 }
 

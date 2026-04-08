@@ -5,6 +5,7 @@ function Sales(props) {
 
   // Lifecycle Example
   // Runs when component loads and whenever orders change
+  //demonstartes hooks
   useEffect(() => {
     console.log("Sales module loaded or updated.");
   }, [props.orders]);
@@ -17,12 +18,10 @@ function Sales(props) {
 
       {/* Display number of orders */}
       <p>Total Orders: {props.orders}</p>
-
+      {/*USE OF PROPS*/}
       {/* Order creation component */}
       <OrderForm placeOrder={props.placeOrder} />
-
     </div>
-
   );
 }
 
